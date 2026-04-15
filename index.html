@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav>
+    <ul>
+      <li><a href="javascript:void(0)" onclick="showSection('home')">Home</a></li>
+      <li><a href="javascript:void(0)" onclick="showSection('about')">About Me</a></li>
+      <li><a href="javascript:void(0)" onclick="showSection('projects')">Projects</a></li>
+      <li><a href="javascript:void(0)" onclick="showSection('contact')">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Home Section -->
+  <section id="home" class="section active">
+    <img src="Tshanduko.jpeg" alt="My Photo" class="profile-photo" />
+    <h1>Netshandama Tshanduko</h1>
+    <p>               I'm a 2nd year Computer Science student at the University of Venda..</p>
+  </section>
+
+  <!-- About Me Section -->
+  <section id="about" class="section">
+    <h2>About Me</h2>
+
+    <h3>Academic Background</h3>
+    <p>I am currently studying towards a Bachelor of Science in Computer Science at the University of Venda. I am in my second year and I enjoy subjects like Web Development, HCI, and Programming.</p>
+
+    <h3>Skills and Tools</h3>
+    <p>HTML, CSS, Microsoft Word, Microsoft Excel, c++, java, and problem solving.</p>
+
+    <h3>Career Goals</h3>
+    <p>I want to become a software developer and use technology to solve problems in my community.</p>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section">
+    <h2>Projects</h2>
+
+    <div class="project-card">
+      <h3>Student Grade Calculator</h3>
+      <p>A simple tool that calculates a student's final grade based on assignments and exam marks.</p>
+      <p><strong>Tools used:</strong>  Java</p>
+    </div>
+
+    <div class="project-card">
+      <h3>Personal Portfolio Website</h3>
+      <p>This website was built as part of my COM 2301 assignment. It showcases my background, skills, and projects.</p>
+      <p><strong>Tools used:</strong> HTML, CSS</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="mailto:youremail@univen.ac.za">tshandukonetshandama@gmail.com</a></p>
+    <p>GitHub: <a href="https://github.com/yourusername" target="_blank">24013517</a></p>
+    
+  </section>
+
+  <!-- JavaScript -->
+  <script>
+    function showSection(id) {
+      var sections = document.querySelectorAll('.section');
+      for (var i = 0; i < sections.length; i++) {
+        sections[i].classList.remove('active');
+      }
+      document.getElementById(id).classList.add('active');
+    }
+  </script>
+
+</body>
+</html>
